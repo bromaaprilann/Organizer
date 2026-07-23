@@ -1,0 +1,14 @@
+{
+  "name": "product-category-organizer",
+  "version": "1.0.0",
+  "description": "Local product category organizer with CSV upload, rule-based classification, review workflow, and export. Zero external dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

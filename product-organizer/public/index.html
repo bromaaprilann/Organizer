@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Product Category Organizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<div id="toast-root" class="toast-root"></div>
+
+<button class="mobile-menu-btn" id="mobile-menu-btn">&#9776;</button>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">PC</div>
+      <div class="brand-text">
+        <div class="brand-title">Product Organizer</div>
+        <div class="brand-sub" id="active-project-label">No project open</div>
+      </div>
+    </div>
+    <nav class="nav" id="main-nav">
+      <button class="nav-item active" data-page="dashboard"><span class="nav-icon">&#9635;</span> Dashboard</button>
+      <button class="nav-item" data-page="upload"><span class="nav-icon">&#8593;</span> Upload Products</button>
+      <button class="nav-item" data-page="review"><span class="nav-icon">&#9776;</span> Review Products</button>
+      <button class="nav-item" data-page="categories"><span class="nav-icon">&#9673;</span> Categories</button>
+      <button class="nav-item" data-page="rules"><span class="nav-icon">&#9998;</span> Classification Rules</button>
+      <button class="nav-item" data-page="projects"><span class="nav-icon">&#128193;</span> Saved Projects</button>
+      <button class="nav-item" data-page="export"><span class="nav-icon">&#8595;</span> Export</button>
+      <button class="nav-item" data-page="settings"><span class="nav-icon">&#9881;</span> Settings</button>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle">Dark mode</button>
+  </aside>
+
+  <main class="main-content">
+    <div id="page-dashboard" class="page"></div>
+    <div id="page-upload" class="page" style="display:none;"></div>
+    <div id="page-review" class="page" style="display:none;"></div>
+    <div id="page-categories" class="page" style="display:none;"></div>
+    <div id="page-rules" class="page" style="display:none;"></div>
+    <div id="page-projects" class="page" style="display:none;"></div>
+    <div id="page-export" class="page" style="display:none;"></div>
+    <div id="page-settings" class="page" style="display:none;"></div>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

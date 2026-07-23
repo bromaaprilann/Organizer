@@ -1,0 +1,18 @@
+SKU,Product Name,Description,Supplier Category,Brand,Tags,Image URL,Price
+DG-1001,Deshedding Slicker Brush for Dogs,A great brush for removing loose fur from your dog's coat during grooming.,Pet Grooming,PawCare,"dog, grooming, brush",,12.99
+DG-1002,Adjustable Nylon Dog Leash 6ft,Durable and comfortable nylon leash for daily walks with medium to large dogs.,Dog Accessories,PawCare,"dog, leash, walking",,9.49
+DG-1003,Premium Grain-Free Cat Food Salmon Recipe,High protein grain free cat food made with real salmon for adult cats.,Pet Food,Whisker Farms,"cat, food",,24.99
+CM-2001,Ultralight 2-Person Backpacking Tent,A lightweight two person tent perfect for backpacking and thru-hiking trips.,Outdoor Recreation,TrailPeak,"camping, tent, backpacking",,149.00
+CM-2002,Folding Camp Chair with Cup Holder,A compact folding camp chair with mesh back and built in cup holder for camping trips.,Outdoor Recreation,TrailPeak,"camping, chair",,34.00
+KT-3001,Airtight Glass Food Storage Container Set,6-piece airtight glass container set to keep pantry staples fresh.,Kitchen,HomeStyle,"kitchen, storage",,29.99
+KT-3002,8-inch Chef Knife Stainless Steel,Professional-grade stainless steel chef knife with ergonomic handle.,Kitchen,HomeStyle,"kitchen, knife",,39.99
+LT-4001,Modern LED Ceiling Chandelier Light Fixture,A stylish dimmable LED chandelier for dining rooms and entryways.,Home Lighting,Luminae,"lighting, chandelier",,89.00
+FT-5001,Adjustable Dumbbell Set 5 to 50 lbs,Space-saving adjustable dumbbells for home gym strength training.,Fitness Equipment,IronCore,"fitness, dumbbell, strength",,199.00
+FT-5002,Non-Slip Yoga Mat with Carrying Strap,Extra-thick non-slip exercise mat for yoga and stretching.,Exercise,ZenFit,"fitness, yoga",,22.00
+SP-6001,Emergency 72-Hour Bug Out Bag Kit,Complete emergency preparedness kit with food, water filtration, and first aid supplies.,Emergency Supplies,ReadyCore,"survival, emergency, kit",,79.00
+GD-7001,Raised Garden Bed Planter Box,Cedar wood raised garden bed for growing vegetables and flowers.,Outdoor & Garden,GrowRight,"garden, planter",,64.00
+HD-8001,Decorative Ceramic Vase with Gold Trim,A modern decorative vase to accent any living room shelf or mantel.,Home Decor,Casa Living,"home decor, vase",,27.50
+OD-9001,Solar Powered Garden Wind Chime,A solar-lit wind chime for patios and garden spaces.,Outdoor Decor,Casa Living,"outdoor, decor, wind chime",,19.99
+XX-0001,Wireless Bluetooth Over-Ear Headphones,Noise cancelling wireless headphones with 30 hour battery life.,Electronics,SoundMax,"electronics, audio",,59.00
+,Missing SKU Test Product,This row is intentionally missing a SKU to test detection.,Kitchen,HomeStyle,"kitchen",,15.00
+DG-1001,Duplicate SKU Test,This row intentionally reuses SKU DG-1001 to test duplicate detection.,,,,,
